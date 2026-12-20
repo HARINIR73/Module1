@@ -12,7 +12,21 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
-
+```
+n=int(input("Enter a Number:"))
+if n%2==0:
+      print("Even")
+else:
+      print("ODD")
+```
 ## Output
+Output 1:
+Enter a Number: 4
+Even
+
+Output 2:
+Enter a Number: 5
+ODD
 
 ## Result
+Thus,the Python program to check whether the given number is even or odd using if...else statements and the output is verified.
